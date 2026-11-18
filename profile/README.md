@@ -22,7 +22,7 @@
 - [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) — tree-sitter grammars for 300+ languages and code-intelligence primitives.
 - [sceptre](https://github.com/xberg-io/sceptre) — EasyOCR's accuracy in a single Rust binary: CRAFT text detection and gen2 CRNN recognition over ONNX, with no Python runtime.
 - [alef](https://github.com/xberg-io/alef) — the polyglot binding generator that produces every per-language binding across the polyglot repos.
-- [sdks](https://github.com/xberg-io/sdks) — official client SDKs for the extraction API served by Xberg Enterprise and Xberg Pro.
+- [sdks](https://github.com/xberg-io/sdks) — official client SDKs for the extraction API served by [Xberg Enterprise](https://pro.xberg.io) and [Xberg Pro](https://pro.xberg.io).
 
 ## Why Xberg
 
