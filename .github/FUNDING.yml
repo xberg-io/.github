@@ -1,0 +1,4 @@
+# Organization default: every xberg-io repository without its own
+# .github/FUNDING.yml inherits this sponsor button. The file must live in the
+# .github folder of this repository for GitHub to pick it up as a default.
+github: xberg-io

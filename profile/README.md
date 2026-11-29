@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://docs.xberg.io"><img src="https://img.shields.io/badge/Docs-xberg.io-007ec6" alt="Documentation"></a>
   <a href="https://discord.gg/xt9WY3GnKR"><img src="https://img.shields.io/badge/Discord-Join-007ec6?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://github.com/sponsors/xberg-io"><img src="https://img.shields.io/badge/Sponsor-xberg--io-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor"></a>
   <a href="https://github.com/xberg-io/xberg/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-007ec6" alt="License"></a>
 </p>
 
@@ -30,6 +31,11 @@
 - **Runs anywhere** — use xberg as a library, CLI, REST API, MCP server, or Docker image; it runs on CPU by default, with no GPU required.
 - **Built for RAG** — xberg ships chunking, local or provider-hosted embeddings, and reranking; tree-sitter-language-pack splits code into syntax-aware chunks.
 - **MIT licensed** — every repository above is MIT; bundled third-party components keep their own licenses (see each repo's ATTRIBUTIONS.md where present; xberg also ships THIRD_PARTY_LICENSES.md).
+
+## Sponsors
+
+Xberg is open source and funded by the companies that depend on it. Sponsorship pays for
+maintenance, benchmarks, and releases across the ecosystem — [become a sponsor](https://github.com/sponsors/xberg-io).
 
 ## Community
 
