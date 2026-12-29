@@ -19,11 +19,12 @@
 - [xberg](https://github.com/xberg-io/xberg) — the open-source content-intelligence engine: text, tables, and metadata from 100+ formats, with OCR, transcription, and code intelligence.
 - [crawlberg](https://github.com/xberg-io/crawlberg) — web crawling and scraping with HTML→Markdown and headless-Chrome fallback.
 - [html-to-markdown](https://github.com/xberg-io/html-to-markdown) — fast, lossless HTML→Markdown engine.
-- [liter-llm](https://github.com/xberg-io/liter-llm) — universal LLM API client with native bindings and a catalog of 170+ providers.
-- [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) — tree-sitter grammars for 426 languages and code-intelligence primitives.
+- [liter-llm](https://github.com/xberg-io/liter-llm) — universal LLM API client with native bindings and a catalog of 380+ providers.
+- [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) — tree-sitter grammars for 461 languages and code-intelligence primitives.
 - [sceptre](https://github.com/xberg-io/sceptre) — EasyOCR's accuracy in a single Rust binary: CRAFT text detection and gen2 CRNN recognition over ONNX, with no Python runtime.
 - [alef](https://github.com/xberg-io/alef) — the polyglot binding generator that produces every per-language binding across the polyglot repos.
 - [sdks](https://github.com/xberg-io/sdks) — official client SDKs for the extraction API served by [Xberg Enterprise](https://pro.xberg.io) and [Xberg Pro](https://pro.xberg.io).
+- [plugins](https://github.com/xberg-io/plugins) — plugin marketplace that gives coding agents xberg, crawlberg, html-to-markdown, liter-llm, tree-sitter-language-pack and sceptre as MCP servers and skills.
 
 ## Why Xberg
 
